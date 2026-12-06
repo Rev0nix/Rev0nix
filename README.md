@@ -52,7 +52,7 @@
 - Civic issue reporting and tracking application designed to help people report local infrastructure problems.
 - Includes issue reporting, location-based mapping, and status tracking.
 - Uses **OpenStreetMap and Leaflet** for map integration.
-- Repository: [Rev0nix/Civic Tracker](https://github.com/Rev0nix/civic-tracker)
+- Repository: [Rev0nix/Lokify](https://github.com/Rev0nix/Lokify)
 
 ---
 
